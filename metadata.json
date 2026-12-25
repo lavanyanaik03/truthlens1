@@ -1,0 +1,6 @@
+{
+  "name": "TRUTHLENS",
+  "description": "See Beyond the Image. An intelligent image-authenticity platform for investigating visual integrity, metadata, AI generation indicators, and caption evidence.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
